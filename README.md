@@ -46,3 +46,8 @@ Use the demo verification code displayed in the application.
 ## Note
 
 This is an educational UI prototype. It does not connect to Telegram servers or provide real messaging, calls, or SMS verification.
+## Project Demo
+
+Watch the project demonstration video:
+
+[TelegramClone Demo Video](https://youtu.be/5QzUT9RW-80)
